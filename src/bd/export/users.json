@@ -1,0 +1,155 @@
+{
+  "0FxS9zEmaIOSwQDBgIFZAZxJ8DB2": {
+    "createdAt": "2026-12-06T15:48:59.093Z",
+    "draws": 0,
+    "name": "Gabi Martins",
+    "wins": 7,
+    "gamesPlayed": 11,
+    "score": 1020,
+    "losses": 4
+  },
+  "8AxEx1m30MRPNCW2RMLfbweVkEp2": {
+    "draws": 0,
+    "gamesPlayed": 5,
+    "name": "Lucas Prado",
+    "score": 410,
+    "createdAt": "2026-12-06T15:49:06.925Z",
+    "wins": 3,
+    "losses": 2
+  },
+  "8OnVlnz6tChpDzMA0cNZdNU0Bi53": {
+    "losses": 0,
+    "score": 100,
+    "gamesPlayed": 1,
+    "createdAt": "2026-12-06T16:06:16.759Z",
+    "wins": 1,
+    "name": "Rafael-teste1",
+    "draws": 0
+  },
+  "GsxYuFBc0Ph2BWCliJxHyExqfcP2": {
+    "createdAt": "2026-12-06T15:48:51.393Z",
+    "name": "Bruno Lima",
+    "draws": 0,
+    "wins": 13,
+    "losses": 7,
+    "gamesPlayed": 20,
+    "score": 1980
+  },
+  "IihjhxVtGJewsldBLje9sZIWXgE2": {
+    "draws": 0,
+    "wins": 5,
+    "name": "Íris Costa",
+    "losses": 3,
+    "score": 760,
+    "gamesPlayed": 8,
+    "createdAt": "2026-12-06T15:49:02.040Z"
+  },
+  "Jz7I5uM2sghOUlsgYYjHy9P4vRy1": {
+    "name": "Karen Melo",
+    "draws": 0,
+    "gamesPlayed": 5,
+    "wins": 3,
+    "createdAt": "2026-12-06T15:49:05.138Z",
+    "losses": 2,
+    "score": 520
+  },
+  "M0bajjYmoJUcH3FW1kdUkQuStfr1": {
+    "score": 1190,
+    "gamesPlayed": 12,
+    "losses": 4,
+    "createdAt": "2026-12-06T15:48:57.701Z",
+    "name": "Fábio Nunes",
+    "wins": 8,
+    "draws": 0
+  },
+  "V22djwmgClMrvGV5uvnAoHt87Fa2": {
+    "score": 880,
+    "gamesPlayed": 9,
+    "createdAt": "2026-12-06T15:49:00.642Z",
+    "losses": 3,
+    "wins": 6,
+    "draws": 0,
+    "name": "Heitor Reis"
+  },
+  "ZM8fEYkucrUJSwTuwvEQOHGXiBI3": {
+    "gamesPlayed": 24,
+    "name": "Ana Souza",
+    "losses": 8,
+    "wins": 16,
+    "score": 2350,
+    "createdAt": "2026-12-06T15:48:49.763Z",
+    "draws": 0
+  },
+  "aD0AL1oa4DcWB5rKrSKPeJg02Hh2": {
+    "draws": 0,
+    "wins": 0,
+    "createdAt": "2026-12-06T15:49:12.398Z",
+    "name": "Paulo Viana",
+    "losses": 0,
+    "gamesPlayed": 0,
+    "score": 50
+  },
+  "fIEE90KEbvYYfLNaWcZm8WCcRCq2": {
+    "score": 640,
+    "createdAt": "2026-12-06T15:49:03.729Z",
+    "losses": 2,
+    "name": "João Pedro",
+    "wins": 4,
+    "draws": 0,
+    "gamesPlayed": 6
+  },
+  "pdWwa0UbHWasq3LYb7xtaqo4B3f1": {
+    "draws": 0,
+    "createdAt": "2026-12-06T15:48:52.969Z",
+    "gamesPlayed": 17,
+    "wins": 11,
+    "score": 1720,
+    "losses": 6,
+    "name": "Carla Dias"
+  },
+  "rFFjHU5F5JR2LuDrW24WeCkeiED2": {
+    "gamesPlayed": 3,
+    "wins": 2,
+    "score": 300,
+    "name": "Marina Teles",
+    "createdAt": "2026-12-06T15:49:08.285Z",
+    "draws": 0,
+    "losses": 1
+  },
+  "rjWTuJ726bN68Y8oinOAbRbs6GA3": {
+    "wins": 1,
+    "gamesPlayed": 2,
+    "createdAt": "2026-12-06T15:49:11.046Z",
+    "score": 120,
+    "name": "Olívia Pires",
+    "draws": 0,
+    "losses": 1
+  },
+  "yGvMUY8QYwfTxi9ziYMqqPjr2eZ2": {
+    "gamesPlayed": 15,
+    "score": 1510,
+    "losses": 5,
+    "name": "Diego Alves",
+    "wins": 10,
+    "draws": 0,
+    "createdAt": "2026-12-06T15:48:54.421Z"
+  },
+  "yejxCStWU8ODBPIE2adY6u9Nm0N2": {
+    "draws": 0,
+    "wins": 9,
+    "createdAt": "2026-12-06T15:48:55.979Z",
+    "name": "Elisa Rocha",
+    "gamesPlayed": 14,
+    "score": 1340,
+    "losses": 5
+  },
+  "zhQbVbB60aOarBtNcVZbfbrP9gF2": {
+    "gamesPlayed": 2,
+    "name": "Nico Barros",
+    "draws": 0,
+    "wins": 1,
+    "losses": 1,
+    "createdAt": "2026-12-06T15:49:09.657Z",
+    "score": 210
+  }
+}

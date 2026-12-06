@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "Minefield Online",
+    "slug": "minefield-online",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "scheme": "minefield",
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "3e6db8b2-6dc3-4c1c-b906-1e563c79dba4"
+      }
+    },
+    "owner": "barucson",
+    "runtimeVersion": "exposdk:58.0.0",
+    "updates": {
+      "url": "https://u.expo.dev/3e6db8b2-6dc3-4c1c-b906-1e563c79dba4"
+    },
+    "platforms": [
+      "ios",
+      "android"
+    ]
+  }
+}
